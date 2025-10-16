@@ -1,0 +1,41 @@
+.item-pedido-row td,
+.item-pedido-row th {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.pedido-foto img {
+  width: 150px;
+  border-radius: 0.5rem;
+}
+
+.pedido-acoes {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.icone-excluir {
+  color: #E56773;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+.icone-excluir:hover {
+  color: #F08A96;
+}
+
+.icone-responder {
+  color: #FEE29B;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+.icone-responder:hover {
+  color: #FFD700;
+}
+
+.icone-ok {
+  width: 60px;
+}

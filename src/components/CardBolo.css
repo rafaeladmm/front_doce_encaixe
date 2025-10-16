@@ -1,0 +1,70 @@
+.card-bolo {
+  max-width: 300px;
+  background-color: #FFF6E5; /* Fundo de seção */
+  border: 1px solid #E56773; /* Destaque */
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  margin: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-bolo-img {
+  width: 100%;
+  height: 200px; /* altura padronizada */
+  object-fit: cover; /* mantém proporção sem distorcer */
+  border-bottom: 1px solid #E56773;
+}
+
+.card-bolo-body {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-bolo-title {
+  margin-bottom: 0.5rem;
+  font-family: 'Courgette', cursive;
+  font-size: 1.5rem;
+  color: #6B3E26;
+}
+
+.card-bolo-preco {
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #E56773;
+  font-family: 'Quicksand', sans-serif;
+}
+
+.card-bolo-peso,
+.card-bolo-descricao {
+  margin-bottom: 0.5rem;
+  font-family: 'Quicksand', sans-serif;
+  color: #6B3E26;
+}
+
+.card-bolo-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  font-family: 'Quicksand', sans-serif;
+  font-size: 0.9rem;
+  color: #fff;
+  background-color: #E56773;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+  margin-top: auto; /* força o botão ficar no fim do card */
+}
+
+.card-bolo-btn:hover {
+  background-color: #C94C5B;
+}
+
+.card-bolo-btn-icon {
+  width: 14px;
+  height: 10px;
+  margin-left: 0.5rem;
+}

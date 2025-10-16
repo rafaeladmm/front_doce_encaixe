@@ -1,0 +1,101 @@
+.input-pesquisa-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    max-width: 900px;
+    margin: 1rem auto;
+}
+
+.input-pesquisa-form {
+    flex: 1;
+    position: relative;
+}
+
+.input-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.input-pesquisa {
+    width: 100%;
+    height: 50px;
+    padding: 0.75rem 2.5rem 0.75rem 1rem; /* espaço para a lupa à direita */
+    border: 2px solid #6B3E26;
+    border-radius: 40px;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 0.95rem;
+    color: #6B3E26;
+    background-color: #FFF6E5;
+}
+
+.input-pesquisa:focus {
+    outline: none;
+    border-color: #E56773;
+    box-shadow: 0 0 0 2px #FEE29B;
+}
+
+/* Botão da lupa transparente à direita */
+.input-search-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background-color: transparent !important; /* força fundo transparente */
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    outline: none; /* remove contorno de foco do browser */
+    box-shadow: none;
+    appearance: none;
+}
+
+.input-search-btn:focus {
+    outline: none;
+}
+
+.input-search-btn svg {
+    display: block;
+    width: 18px;
+    height: 18px;
+    color: #6B3E26; /* tom de marrom */
+    pointer-events: none; /* garante que clique funcione no botão */
+    background-color: transparent; /* remove qualquer fundo do SVG */
+}
+
+/* Botão Exibir Destaques */
+.btn-destaques {
+    background-color: #E56773;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    font-family: 'Quicksand', sans-serif;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    align-self: center;
+}
+
+.btn-destaques:hover {
+    background-color: #C94C5B;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    .input-pesquisa-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .input-wrapper {
+        width: 100%;
+    }
+
+    .btn-destaques {
+        width: 100%;
+    }
+}

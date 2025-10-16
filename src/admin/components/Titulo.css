@@ -1,0 +1,49 @@
+.titulo-navbar {
+  background-color: var(--cor-destaque);
+  display: flex;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 50;
+  padding: 0 1rem;
+  height: 80px;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.titulo-container {
+  display: flex;
+  align-items: center;
+}
+
+.titulo-logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--cor-texto);
+}
+
+.titulo-img {
+  height: 64px;
+  margin-right: 1rem;
+}
+
+.titulo-texto {
+  font-family: var(--fonte-titulo-principal);
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.titulo-usuario {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  gap: 0.5rem;
+  color: var(--cor-texto);
+}
+
+.titulo-icone {
+  font-size: 1.5rem;
+}

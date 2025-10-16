@@ -1,0 +1,34 @@
+/* :root {
+  --cor-fundo: #F8C7CC;
+  --cor-destaque: #E56773;
+  --cor-contraste: #FEE29B;
+  --cor-texto: #6B3E26;
+  --cor-secao: #FFF6E5;
+
+  --fonte-principal: 'Quicksand', sans-serif;
+  --fonte-titulo-secundario: 'Courgette', cursive;
+  --fonte-titulo-principal: 'Pacifico', cursive;
+}
+
+body {
+  font-family: var(--fonte-principal);
+
+  color: var(--cor-texto);
+}
+
+h1, h2, h3 {
+  font-family: var(--fonte-titulo-principal);
+}
+
+h4, h5, h6 {
+  font-family: var(--fonte-titulo-secundario);
+}
+
+button {
+  background-color: var(--cor-destaque);
+  color: #fff;
+}
+
+.section {
+  background-color: var(--cor-secao);
+} */

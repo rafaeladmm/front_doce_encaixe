@@ -1,0 +1,58 @@
+.admin-bolos-container {
+  margin: 2rem;
+  margin-top: 6rem;
+}
+
+.admin-bolos-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.admin-bolos-header h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #6B3E26;
+}
+
+.btn-novo-bolo {
+  background-color: #E56773;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  font-weight: bold;
+  border-radius: 0.5rem;
+  text-decoration: none;
+}
+
+.btn-novo-bolo:hover {
+  background-color: #F08A96;
+}
+
+.admin-bolos-table-container {
+  overflow-x: auto;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  border-radius: 0.5rem;
+}
+
+.admin-bolos-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-bolos-table th,
+.admin-bolos-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.admin-bolos-table th {
+  background-color: #FFF6E5;
+  color: #6B3E26;
+  font-weight: bold;
+}
+
+.admin-bolos-table tr:nth-child(even) {
+  background-color: #F8C7CC20;
+}

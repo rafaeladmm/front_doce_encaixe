@@ -1,0 +1,52 @@
+/* Fonte principal QuickSand */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
+/* Fontes para títulos secundários e principais */
+@import url('https://fonts.googleapis.com/css2?family=Courgette&family=Pacifico&display=swap');
+
+.layout-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #F8C7CC; /* fundo geral */
+    font-family: 'Quicksand', sans-serif;
+}
+
+.layout-main {
+    flex: 1;
+    padding: 2rem;
+    background-color: #FFF6E5; /* seções neutras */
+}
+
+/* Para títulos que podem usar fontes Courgette ou Pacifico */
+.layout-main h1,
+.layout-main h2,
+.layout-main h3,
+.layout-main h4,
+.layout-main h5 {
+    font-family: 'Courgette', cursive;
+    color: #6B3E26; /* textos principais */
+}
+
+.layout-main h1.special {
+    font-family: 'Pacifico', cursive;
+    color: #6B3E26;
+}
+
+/* Estilização de links e botões padrão */
+.layout-main a,
+.layout-main button {
+    font-family: 'Quicksand', sans-serif;
+    color: #fff;
+    background-color: #E56773; /* botões/destaques */
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.layout-main a:hover,
+.layout-main button:hover {
+    background-color: #FEE29B; /* destaque/contraste ao passar o mouse */
+    color: #6B3E26;
+}

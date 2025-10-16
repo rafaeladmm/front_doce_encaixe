@@ -1,0 +1,39 @@
+.admin-clientes-container {
+  padding: 2rem;
+}
+
+.admin-clientes-title {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.admin-clientes-table-container {
+  overflow-x: auto;
+}
+
+.admin-clientes-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-clientes-table th,
+.admin-clientes-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.cliente-acoes {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.icone-excluir {
+  color: #E56773;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+.icone-excluir:hover {
+  color: #F08A96;
+}

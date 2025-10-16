@@ -1,0 +1,95 @@
+/* Container lateral */
+.menu-lateral {
+  position: fixed;
+  top: 6rem;
+  left: 0;
+  width: 250px;
+  height: 100vh;
+  background-color: #FFF6E5 !important; /* força o rosa escuro */
+  box-shadow: 3px 0 10px rgba(0,0,0,0.1);
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+/* Conteúdo interno */
+.menu-lateral-conteudo {
+  padding: 2rem 1rem;
+}
+
+/* Título do menu */
+.menu-lateral-titulo {
+  font-family: 'Pacifico', cursive;
+  font-size: 1.8rem;
+  color: #6B3E26; /* fonte clara */
+  margin-bottom: 2rem;
+  text-align: left;
+  margin-left: 15px;
+}
+
+/* Lista do menu */
+.menu-lateral-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* Item do menu */
+.menu-lateral-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem 1rem;
+  color: #E56773; /* fonte clara */
+  font-weight: 500;
+  font-family: 'Quiquisand', sans-serif;
+  cursor: pointer;
+  border-radius: 0.75rem;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  background-color: transparent;
+}
+
+/* Hover */
+.menu-lateral-item:hover {
+  background-color: #FEE29B; /* contraste */
+  color: #6B3E26; /* texto escuro ao passar hover */
+  transform: translateX(5px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Ícones */
+.menu-lateral-icone {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  color: inherit;
+}
+
+/* Subtítulo dentro do item */
+.menu-lateral-item span {
+  font-family: 'Courgette', cursive;
+}
+
+/* Sair destacado */
+.menu-lateral-sair {
+  font-weight: bold;
+}
+
+.menu-lateral-sair:hover {
+  background-color: #FFF6E5; /* hover claro */
+  color: #E56773; /* texto rosa escuro */
+}
+
+/* Logo do menu */
+.menu-lateral-logo {
+  display: block;
+  max-width: 170px; /* tamanho pequeno */
+  height: auto;
+  margin-top: -120px;
+  margin-bottom:25px;
+  margin-left: 15px;
+}

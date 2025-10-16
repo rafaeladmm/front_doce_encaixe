@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Courgette&family=Pacifico&display=swap');
+
+/* ===== CONTAINER PRINCIPAL ===== */
+.cadcliente-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Quicksand', sans-serif;
+    padding: 1rem;
+}
+
+/* ===== CARD ===== */
+.cadcliente-card {
+    width: 600px;
+    padding: 40px;
+    border: 1px solid #E56773;
+    background-color: #FFF6E5;
+    border-radius: 2rem;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.18);
+    transition: all 0.3s;
+}
+
+.cadcliente-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.25);
+}
+
+.cadcliente-card-inner {
+    padding: 3rem 2rem;
+}
+
+/* ===== TÍTULO ===== */
+.cadcliente-title {
+    font-family: 'Courgette', cursive;
+    font-size: 2rem;
+    color: #6B3E26;
+    text-align: center;
+    margin-bottom: 2rem;
+    letter-spacing: 0.5px;
+}
+
+/* ===== FORM ===== */
+.cadcliente-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+/* ===== INPUTS ===== */
+.input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #6B3E26;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border-radius: 1rem;
+    border: 1.5px solid #E56773;
+    font-size: 0.95rem;
+    transition: all 0.3s;
+    background-color: #FFF6E5;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #6B3E26;
+    box-shadow: 0 0 0 4px rgba(229,103,115,0.2);
+}
+
+/* ===== BOTÃO ===== */
+.btn-primary {
+    padding: 0.9rem;
+    font-size: 1rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 1.25rem;
+    background: linear-gradient(90deg, #E56773, #FEE29B);
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 8px 20px rgba(229,103,115,0.4);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(90deg, #FEE29B, #E56773);
+    color: #6B3E26;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(229,103,115,0.5);
+}
+
+/* ===== LINK LOGIN ===== */
+.cadcliente-login-text {
+    font-size: 0.9rem;
+    text-align: center;
+    color: #6B3E26;
+    margin-top: 1rem;
+}
+
+.cadcliente-login-link {
+    font-weight: 700;
+    color: #E56773;
+    text-decoration: underline;
+    transition: all 0.3s;
+}
+
+.cadcliente-login-link:hover {
+    color: #6B3E26;
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 500px) {
+    .cadcliente-card-inner {
+        padding: 2rem 1.5rem;
+    }
+
+    .cadcliente-title {
+        font-size: 1.75rem;
+    }
+
+    .btn-primary {
+        font-size: 0.95rem;
+    }
+}

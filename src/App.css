@@ -1,0 +1,35 @@
+.app-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+    font-family: 'Quicksand', sans-serif;
+    background-color: #FFF6E5;
+    color: #6B3E26;
+}
+
+.app-conteudo {
+    margin-top: 2rem;
+    justify-content: center;
+}
+
+.app-titulo {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.5rem;
+    margin-top: 4rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.app-titulo-destaque {
+    text-decoration: underline;
+    text-decoration-color: #E56773;
+}
+
+.app-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+    justify-content: center; /* centraliza as colunas */
+    justify-items: center;   /* centraliza cada item dentro da célula */
+
+}

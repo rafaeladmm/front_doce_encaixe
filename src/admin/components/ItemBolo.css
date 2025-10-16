@@ -1,0 +1,50 @@
+/* Estilo geral das linhas da tabela */
+.item-bolo-row td,
+.item-bolo-row th {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+  vertical-align: middle;
+}
+
+/* Imagem do bolo */
+.item-bolo-row img {
+  width: 150px;
+  border-radius: 0.5rem;
+}
+
+/* Linha em destaque (bolo destacado) */
+.item-bolo-row.destaque td {
+  font-weight: bold;
+}
+
+/* Ações (excluir e destaque) */
+.bolo-acoes {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Ícone de excluir */
+.icone-excluir {
+  color: #E56773;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+.icone-excluir:hover {
+  color: #F08A96;
+}
+
+/* Ícone de destaque (estrela) - padrão */
+.icone-destaque {
+  color: #FEE29B;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+.icone-destaque:hover {
+  color: #FFD700;
+}
+
+/* ✅ Quando o bolo estiver marcado como destaque */
+.destaque-ativo {
+  color: #FFD700;
+}

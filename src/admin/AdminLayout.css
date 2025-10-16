@@ -1,0 +1,33 @@
+/* Container principal do layout */
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  font-family: var(--fonte-principal);
+  color: var(--cor-texto);
+}
+
+/* Área do menu lateral */
+.admin-layout aside {
+  width: 250px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  padding-top: 100px; /* espaço para o Titulo */
+  background-color: var(--cor-secundaria); /* ex: azul claro */
+  overflow-y: auto;
+  border-right: 1px solid #ccc;
+}
+
+/* Área principal do conteúdo */
+.admin-content {
+  margin-left: 250px; /* mesma largura do menu lateral */
+  padding: 100px 20px 20px 20px; /* espaço para o Titulo e margens */
+  flex: 1;
+  background-color: var(--cor-fundo); /* cor de fundo da página */
+}
+
+/* Toaster ajustado para não sobrepor menu lateral */
+.sonner-toaster {
+  z-index: 9999;
+}

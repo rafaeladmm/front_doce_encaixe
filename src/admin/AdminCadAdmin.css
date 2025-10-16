@@ -1,0 +1,65 @@
+.admin-cadadmin-container {
+  max-width: 1200px;
+  margin: 100px auto 0 auto;
+  padding: 0 20px;
+  font-family: var(--fonte-principal);
+  color: var(--cor-texto);
+}
+
+.admin-cadadmin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.admin-cadadmin-header h1 {
+  font-family: var(--fonte-titulo-principal);
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.btn-novo-admin {
+  padding: 10px 20px;
+  background-color: var(--cor-destaque);
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+}
+
+.btn-novo-admin:hover {
+  background-color: #d45460; /* tom mais escuro do destaque */
+}
+
+.admin-cadadmin-table-wrapper {
+  overflow-x: auto;
+}
+
+.admin-cadadmin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--cor-secao);
+}
+
+.admin-cadadmin-table th,
+.admin-cadadmin-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ccc;
+}
+
+.admin-cadadmin-table th {
+  background-color: var(--cor-destaque);
+  color: #fff;
+  font-family: var(--fonte-titulo-secundario);
+}
+
+.admin-cadadmin-table tr:nth-child(even) {
+  background-color: #f7f7f7;
+}
+
+.admin-cadadmin-table tr:hover {
+  background-color: #f1e0e0;
+}

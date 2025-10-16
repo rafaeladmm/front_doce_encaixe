@@ -1,0 +1,67 @@
+.admin-novo-bolo-container {
+  width: 600px;
+  margin: 50px auto 0 auto;
+  padding: 50px;
+  font-family: var(--fonte-principal);
+  color: var(--cor-texto);
+  background-color: #fff6e5be;
+  border-radius: 50px;
+  border: 1px solid #e56773;
+}
+
+.admin-novo-bolo-title {
+  font-family: var(--fonte-titulo-principal);
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.admin-novo-bolo-form .form-group {
+  margin-bottom: 15px;
+}
+
+.admin-novo-bolo-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.admin-novo-bolo-form input,
+.admin-novo-bolo-form select,
+.admin-novo-bolo-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid var(--cor-borda);
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: var(--fonte-principal);
+  background-color: #F8C7CC;
+  
+}
+
+.admin-novo-bolo-form input:focus,
+.admin-novo-bolo-form select:focus,
+.admin-novo-bolo-form textarea:focus {
+  border-color: var(--cor-principal);
+  outline: none;
+  box-shadow: 0 0 5px rgba(6, 14, 26, 0.5);
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  background-color: #F8C7CC;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  
+}
+
+.btn-submit:hover {
+  background-color: #e56773;
+}

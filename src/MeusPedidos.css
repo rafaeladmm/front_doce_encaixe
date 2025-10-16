@@ -1,0 +1,71 @@
+
+
+.minhas-propostas-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.titulo-principal {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.destaque {
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-decoration-color: #e56773;
+}
+
+.nenhuma-proposta {
+    font-size: 1.5rem;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.propostas-tabela {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.propostas-tabela th, .propostas-tabela td {
+    border: 1px solid #e56773;
+    padding: 12px;
+    text-align: left;
+}
+
+.propostas-tabela th {
+    background-color: #f8c7cc77;
+    font-weight: bold;
+}
+
+.proposta-linha:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.proposta-foto img {
+    width: 150px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.proposta-descricao, .proposta-resposta {
+    max-width: 300px;
+}
+
+@media (max-width: 768px) {
+    .propostas-tabela, .propostas-tabela thead, .propostas-tabela tbody, .propostas-tabela th, .propostas-tabela td, .propostas-tabela tr {
+        display: block;
+    }
+
+    .propostas-tabela tr {
+        margin-bottom: 15px;
+    }
+
+    .proposta-foto img {
+        width: 100%;
+        max-width: 300px;
+    }
+}
